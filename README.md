@@ -142,28 +142,28 @@ I'm **Abdelkader Mohamed**, a passionate **Front-End Developer** focused on crea
 
 # 💼 Featured Projects
 
-## 🏠 RentalHub — Smart Peer-to-Peer Rental Platform
+## 🏠 RentalHub — Peer-to-Peer Rental Platform
 
-> A full-stack rental marketplace that connects **item owners with renters** through a trusted, intelligent and user-friendly rental experience.
+> A smart rental marketplace that connects **item owners with renters**, providing a secure and intelligent rental experience.
 
 ### ✨ Key Features
 
-* 🤖 **AI-powered smart search** for natural-language queries
-* 👥 Multi-role architecture: **Renter • Owner • Admin**
-* 💬 Integrated **real-time chat**
+* 🤖 **AI-powered smart search** using natural-language queries
+* 👥 Multi-role system: **Renter • Owner • Admin**
+* 💬 User-to-user **chat system**
 * 💰 Digital **wallet & transaction management**
 * 🔐 Secure rental workflow
 * 📦 Subscription packages for owners
 * 💸 Automated **5% platform commission**
-* 🔎 Intelligent item discovery
-* 🌍 **Arabic & English** localization
+* 🔎 Smart item discovery
+* 🌍 Arabic & English localization
 * ↔️ Full **RTL support**
 * 📱 Cross-platform mobile application
-* 🧑‍💼 Dedicated administration capabilities
+* 🧑‍💼 Admin management system
 
 ### 🛠️ Technologies
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=react,angular,cs,dotnet,python,fastapi,flutter,sqlserver,git,github" />
 </p>
 
@@ -176,163 +176,88 @@ I'm **Abdelkader Mohamed**, a passionate **Front-End Developer** focused on crea
 
 ---
 
-## 🚗 AutoVibe — Automotive Web Platform
+## 🚗 AutoVibe — Automotive Spare Parts Platform
 
-> A modern automotive platform built around a clean interface, responsive layouts and smooth user interactions.
+> A modern automotive platform focused on helping users **discover and find car spare parts** through a clean and responsive browsing experience.
 
 ### ✨ Key Features
 
-* 🚘 Modern automotive-focused interface
-* 🔎 Search & filtering experience
+* 🔎 **Spare parts search & filtering**
+* 🚘 Automotive spare parts catalog
+* 🏷️ Product categories and specifications
+* 📦 Structured product presentation
+* 🔍 Easy parts discovery
 * 📱 Fully responsive design
-* ⚡ Optimized frontend performance
-* 🎨 Clean and modern UI/UX
-* 🧩 Reusable UI components
-* 🌐 Responsive layouts across devices
+* 🎨 Modern automotive-focused UI/UX
+* 🧩 Reusable frontend components
+* ⚡ Fast and optimized user experience
 
 ### 🛠️ Technologies
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,vite,git,github" />
 </p>
 
 **Frontend:** HTML5 • CSS3 • JavaScript • React.js
 **UI:** Bootstrap • Responsive Design
-**Tooling:** Vite • Git • GitHub
-
----
-
-## 🩸 BloodLink AI — Smart Blood Donation Platform
-
-> A smart platform designed to help connect **blood donors with people in need**, making donor discovery more efficient and accessible.
-
-### ✨ Key Features
-
-* 🩸 Donor & recipient management
-* 🔎 Smart donor discovery
-* 🤖 AI-assisted functionality
-* 📍 Location-aware donor search
-* 📱 Responsive interface
-* ⚡ Fast and user-friendly experience
-* 🎯 Simplified donor matching workflow
-
-### 🛠️ Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,git,github" />
-</p>
-
-**Frontend:** React.js • JavaScript • HTML5 • CSS3
-**Integration:** REST APIs • AI Services
-**Tools:** Git • GitHub
-
----
-
-## 🍽️ Restaurant Management System
-
-> A complete digital restaurant solution combining a **customer-facing website, digital menu and administration dashboard**.
-
-### ✨ Key Features
-
-* 📋 Dynamic digital menu
-* 🛒 Interactive ordering workflow
-* 🧑‍💼 Admin dashboard
-* 🍔 Menu & item management
-* 🖨️ Thermal POS receipt printing
-* 📱 Responsive interface
-* 🌐 Arabic-friendly UI
-* ⚡ Fast and lightweight frontend
-* 🧩 Reusable components
-
-### 🛠️ Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,git,github" />
-</p>
-
-**Frontend:** React.js • JavaScript • HTML5 • CSS3
 **Build Tool:** Vite
-**UI:** Responsive Design • Component-Based Architecture
-**Printing:** Thermal Receipt / POS Integration
+**Architecture:** Component-Based UI
 **Version Control:** Git • GitHub
 
 ---
 
-## 🏋️ Gym Management Dashboard
+## 🏋️ Gym Attendance Dashboard — QR Code Attendance System
 
-> A modern gym management interface focused on **data visualization, member management and an intuitive administration experience**.
+> A gym management dashboard designed to simplify **member attendance tracking using QR codes** and provide administrators with a clear overview of attendance activity.
 
 ### ✨ Key Features
 
-* 📊 Interactive dashboard
+* 📱 **QR Code attendance scanning**
 * 👥 Member management
-* 📈 Data visualization
-* 📱 Responsive dashboard
-* 🎨 Modern UI/UX
-* 🧩 Reusable components
-* 📋 Organized data presentation
+* ✅ Automated attendance recording
+* 📊 Attendance dashboard & statistics
+* 📅 Daily attendance tracking
+* 🔎 Member search & filtering
+* 📈 Attendance data visualization
+* 🧑‍💼 Admin dashboard
+* 📱 Responsive dashboard interface
+* ⚡ Fast attendance check-in workflow
 
 ### 🛠️ Technologies
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,git,github" />
 </p>
 
 **Frontend:** HTML5 • CSS3 • JavaScript
-**UI:** Bootstrap • Responsive Design
+**UI Framework:** Bootstrap
+**Attendance:** QR Code Integration
 **Visualization:** Chart.js
-**Icons:** Font Awesome / Boxicons
+**Icons:** Font Awesome • Boxicons
 **Version Control:** Git • GitHub
 
 ---
 
-## 🦷 Clinic Booking System
+## 📚 VocabHub — Interactive Kids Learning Platform
 
-> A full-stack appointment management system designed to simplify **doctor, clinic and patient booking workflows**.
-
-### ✨ Key Features
-
-* 📅 Appointment scheduling
-* 👨‍⚕️ Doctor management
-* 🏥 Clinic management
-* 👥 User management
-* 🔐 Authentication & authorization
-* 🗄️ Database-driven architecture
-* 📊 Administrative management
-* 🔄 RESTful API architecture
-
-### 🛠️ Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,sqlserver,git,github" />
-</p>
-
-**Backend:** ASP.NET Core Web API • C# • .NET
-**Database:** SQL Server
-**ORM:** Entity Framework Core
-**Data Access:** LINQ
-**Architecture:** REST API
-**Version Control:** Git • GitHub
-
----
-
-## 📚 VocabHub — Educational Platform
-
-> An interactive educational platform designed for young learners, making vocabulary learning more **visual, engaging and accessible**.
+> An interactive educational platform designed specifically for **children**, making vocabulary learning more engaging through visual content and simple interactive experiences.
 
 ### ✨ Key Features
 
+* 🧒 Designed specifically for **young learners**
 * 🧠 Interactive vocabulary learning
-* 🎮 Engaging learning activities
-* 🎨 Child-friendly interface
+* 🎮 Engaging educational activities
+* 🖼️ Visual learning content
+* 🎨 Child-friendly UI/UX
 * 📱 Responsive design
-* 🧩 Structured educational content
-* 👨‍💼 Admin management
-* 🌈 Visual learning experience
+* 🌈 Simple and engaging learning experience
+* 📚 Structured vocabulary content
+* 👨‍💼 Admin management capabilities
+* ⚡ Interactive learning components
 
 ### 🛠️ Technologies
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,vite,git,github" />
 </p>
 
@@ -340,6 +265,7 @@ I'm **Abdelkader Mohamed**, a passionate **Front-End Developer** focused on crea
 **Styling:** Tailwind CSS
 **Build Tool:** Vite
 **Architecture:** Component-Based UI
+**Design:** Responsive Design • Child-Friendly UI/UX
 **Version Control:** Git • GitHub
 
 ---
