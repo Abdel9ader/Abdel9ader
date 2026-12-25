@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://abdel9ader.github.io/Portfolio/"><img src="https://img.shields.io/badge/Visit_My_Portfolio-00FF88?style=for-the-badge&logo=githubpages&logoColor=0D1117" alt="Portfolio" /></a>
+  <a href="https://abdelkader-mohamed.vercel.app/"><img src="https://img.shields.io/badge/Visit_My_Portfolio-00FF88?style=for-the-badge&logo=githubpages&logoColor=0D1117" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/abdelkader-mohamed-a00536249"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:bdelkadermoamed@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -15,97 +15,87 @@
 
 ## 🚀 About Me
 
-I'm a **Front-End Developer** with **2+ years** of experience, building modern, responsive and user-friendly web experiences with **React.js** and **JavaScript**. I enjoy turning designs into real interfaces, and I'm open to collaborating on interesting web projects.
+I'm a **Front-End Developer** from **Cairo, Egypt**. I build responsive web interfaces with **React.js**, **TypeScript** and **JavaScript** and connect them to APIs, so they work as real applications, not just good-looking pages.
+
+- 🎓 B.Sc. in Computer Science, Kafr El-Sheikh University (2022–2026)
+- 🏅 Front-End React Developer track, Digital Egypt Pioneers Initiative (DEPI) with AMIT Learning
+- 🤝 Team projects, including an automotive marketplace with AI-assisted vehicle price estimation and an e-learning platform
+- 💼 Freelance digital menus and WhatsApp ordering for restaurants, with clients in Egypt, Saudi Arabia and Italy
+- 📫 Open to front-end / React roles and freelance projects
 
 <table>
   <tr>
-    <td width="33%" align="center"><h3>🎨</h3><b>UI / UX</b><br/><sub>Modern and clean interfaces</sub></td>
-    <td width="33%" align="center"><h3>⚛️</h3><b>React Development</b><br/><sub>Scalable front-end apps</sub></td>
-    <td width="33%" align="center"><h3>📱</h3><b>Responsive Design</b><br/><sub>Mobile-first, every screen</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><h3>⚡</h3><b>Performance</b><br/><sub>Fast and optimized websites</sub></td>
-    <td align="center"><h3>🔍</h3><b>SEO and Accessibility</b><br/><sub>Apps people can find and use</sub></td>
-    <td align="center"><h3>🔧</h3><b>Git and GitHub</b><br/><sub>Version control and teamwork</sub></td>
+    <td width="33%" align="center"><h3>⚛️</h3><b>React Development</b><br/><sub>Component-based front ends</sub></td>
+    <td width="33%" align="center"><h3>🔌</h3><b>API Integration</b><br/><sub>REST, Axios, React Query</sub></td>
+    <td width="33%" align="center"><h3>📱</h3><b>Responsive Design</b><br/><sub>Phone to desktop</sub></td>
   </tr>
 </table>
 
 ## 💼 Featured Projects
 
 <p align="center">
-  <img src="./assets/rentalhub.svg" width="410" alt="RentalHub, peer-to-peer rental marketplace" />
-  <img src="./assets/autovibe.svg" width="410" alt="AutoVibe, automotive spare parts platform" />
-  <img src="./assets/gym.svg" width="410" alt="Gym attendance dashboard with QR codes" />
-  <img src="./assets/vocabhub.svg" width="410" alt="VocabHub, learning platform for kids" />
+  <a href="https://rental-hub-two.vercel.app/"><img src="./assets/rentalhub.svg" width="410" alt="RentalHub, Peer-to-peer rental marketplace (graduation project)" /></a>
+  <a href="https://rawnq-eosin.vercel.app/"><img src="./assets/ronaq.svg" width="410" alt="RONAQ, Men's streetwear e-commerce" /></a>
+  <a href="https://tiktak-analytics.vercel.app/"><img src="./assets/tiktak.svg" width="410" alt="TIKTAK, Business intelligence dashboard" /></a>
+  <a href="https://razanawebsite.com/"><img src="./assets/razana.svg" width="410" alt="Razana, Clothing e-commerce platform" /></a>
+  <a href="https://motor-fix1.vercel.app/"><img src="./assets/motorfix.svg" width="410" alt="MotorFix, Automotive spare parts and accessories" /></a>
 </p>
 
 <details>
-<summary><b>🏠 RentalHub: all features and stack</b></summary>
+<summary><b>RentalHub: my contribution and stack</b></summary>
 <br/>
 <ul>
-  <li>🤖 AI-powered smart search using natural-language queries</li>
-  <li>👥 Multi-role system: Renter, Owner, Admin</li>
-  <li>💬 User-to-user chat system</li>
-  <li>💰 Digital wallet and transaction management</li>
-  <li>🔐 Secure rental workflow</li>
-  <li>📦 Subscription packages for owners</li>
-  <li>💸 Automated 5% platform commission</li>
-  <li>🔎 Smart item discovery</li>
-  <li>🌍 Arabic and English localization with full RTL support</li>
-  <li>📱 Cross-platform mobile application</li>
-  <li>🧑‍💼 Admin management system</li>
+  <li>Led front-end development: 32 pages across two dashboards and public browsing</li>
+  <li>Built rental listings, in-app messaging, KYC verification with wallet, and a community feed</li>
+  <li>Integrated REST APIs with Axios and React Query for server state and caching</li>
+  <li>Presented the platform in a pitch competition with 20 teams</li>
 </ul>
-<p><b>Stack:</b> React.js, Angular, React Query, Axios, Vite • ASP.NET Core Web API, C#, Entity Framework Core, LINQ • SQL Server • Flutter (BLoC / Cubit) • Python, FastAPI, Google Gemini API, LangChain • Git, GitHub, REST APIs</p>
+<p><b>Stack:</b> React.js, Redux, Axios, React Query, Tailwind CSS, REST APIs</p>
+<p><a href="https://rental-hub-two.vercel.app/">Live demo</a></p>
 </details>
 <details>
-<summary><b>🚗 AutoVibe: all features and stack</b></summary>
+<summary><b>RONAQ: my contribution and stack</b></summary>
 <br/>
 <ul>
-  <li>🔎 Spare parts search and filtering</li>
-  <li>🚘 Automotive spare parts catalog</li>
-  <li>🏷️ Product categories and specifications</li>
-  <li>📦 Structured product presentation</li>
-  <li>🔍 Easy parts discovery</li>
-  <li>📱 Fully responsive design</li>
-  <li>🎨 Modern automotive-focused UI/UX</li>
-  <li>🧩 Reusable frontend components</li>
-  <li>⚡ Fast and optimized user experience</li>
+  <li>Rebuilt and architected the full front end</li>
+  <li>Shop with live search, filters, sorting and pagination; cart with promo codes and shipping tiers</li>
+  <li>Role-protected admin dashboard for products, categories, orders and users</li>
+  <li>Image upload with compression, and state persisted in localStorage</li>
 </ul>
-<p><b>Stack:</b> HTML5, CSS3, JavaScript, React.js • Bootstrap • Vite • Component-based UI • Git, GitHub</p>
+<p><b>Stack:</b> React, TypeScript, Tailwind CSS, React Router, Vite, Context API, Lucide Icons, localStorage</p>
+<p><a href="https://rawnq-eosin.vercel.app/">Live demo</a></p>
 </details>
 <details>
-<summary><b>🏋️ Gym Attendance Dashboard: all features and stack</b></summary>
+<summary><b>TIKTAK: my contribution and stack</b></summary>
 <br/>
 <ul>
-  <li>📱 QR code attendance scanning</li>
-  <li>👥 Member management</li>
-  <li>✅ Automated attendance recording</li>
-  <li>📊 Attendance dashboard and statistics</li>
-  <li>📅 Daily attendance tracking</li>
-  <li>🔎 Member search and filtering</li>
-  <li>📈 Attendance data visualization</li>
-  <li>🧑‍💼 Admin dashboard</li>
-  <li>📱 Responsive dashboard interface</li>
-  <li>⚡ Fast check-in workflow</li>
+  <li>Built a responsive dashboard with reusable components and interactive charts</li>
+  <li>Customer, product and transaction management with data filtering</li>
+  <li>Reports with CSV export and persistent user preferences</li>
+  <li>Front-end demonstration using simulated business data</li>
 </ul>
-<p><b>Stack:</b> HTML5, CSS3, JavaScript • Bootstrap • QR code integration • Chart.js • Font Awesome, Boxicons • Git, GitHub</p>
+<p><b>Stack:</b> React.js, JavaScript, Tailwind CSS, Recharts, Zustand, React Router, Vite</p>
+<p><a href="https://tiktak-analytics.vercel.app/">Live demo</a></p>
 </details>
 <details>
-<summary><b>📚 VocabHub: all features and stack</b></summary>
+<summary><b>Razana: my contribution and stack</b></summary>
 <br/>
 <ul>
-  <li>🧒 Designed specifically for young learners</li>
-  <li>🧠 Interactive vocabulary learning</li>
-  <li>🎮 Engaging educational activities</li>
-  <li>🖼️ Visual learning content</li>
-  <li>🎨 Child-friendly UI/UX</li>
-  <li>📱 Responsive design</li>
-  <li>🌈 Simple and engaging learning experience</li>
-  <li>📚 Structured vocabulary content</li>
-  <li>👨‍💼 Admin management capabilities</li>
-  <li>⚡ Interactive learning components</li>
+  <li>Developed the front end with reusable components and responsive layouts</li>
+  <li>Integrated ASP.NET Core backend services through REST APIs</li>
 </ul>
-<p><b>Stack:</b> React.js, JavaScript, HTML5, CSS3 • Tailwind CSS • Vite • Component-based UI • Git, GitHub</p>
+<p><b>Stack:</b> React.js, Tailwind CSS, ASP.NET Core, REST APIs</p>
+<p><a href="https://razanawebsite.com/">Live demo</a></p>
+</details>
+<details>
+<summary><b>MotorFix: my contribution and stack</b></summary>
+<br/>
+<ul>
+  <li>Built product browsing, filtering, cart and favorites</li>
+  <li>Integrated a WhatsApp-based ordering flow</li>
+</ul>
+<p><b>Stack:</b> React 19, TypeScript, Vite, Tailwind CSS 4, React Router, Zustand, React Hook Form, Zod, Lucide React</p>
+<p><a href="https://motor-fix1.vercel.app/">Live demo</a></p>
 </details>
 
 ## 🛠️ Tech Stack
@@ -114,7 +104,7 @@ I'm a **Front-End Developer** with **2+ years** of experience, building modern, 
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,sass,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, React, Next.js, Tailwind, Sass, Bootstrap" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,tailwind,sass,bootstrap,cs,cpp&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Redux, Tailwind, Sass, Bootstrap, C#, C++" />
 
 **Tools**
 
@@ -122,7 +112,7 @@ I'm a **Front-End Developer** with **2+ years** of experience, building modern, 
 
 **Currently exploring**
 
-<img src="https://skillicons.dev/icons?i=ts,nodejs,redux&theme=dark" alt="TypeScript, Node.js, Redux" />
+<img src="https://skillicons.dev/icons?i=nextjs,nodejs&theme=dark" alt="Next.js, Node.js" />
 
 </div>
 
