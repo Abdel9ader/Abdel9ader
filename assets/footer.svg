@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="Always learning, always building, always improving">
+<style>.w{animation:mv 12s linear infinite}@keyframes mv{to{transform:translateX(-1000px)}}@media (prefers-reduced-motion:reduce){.w{animation:none}}</style>
+<defs><clipPath id="c"><rect width="1000" height="150" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1000" height="150" fill="#0D1117"/>
+<path class="w" d="M0 100C160 70 340 130 500 100S840 70 1000 100S1340 130 1500 100S1840 70 2000 100V150H0Z" fill="#00FF88" fill-opacity=".15"/>
+<path class="w" style="animation-duration:8s" d="M0 115C160 93 340 137 500 115S840 93 1000 115S1340 137 1500 115S1840 93 2000 115V150H0Z" fill="#00FF88" fill-opacity=".25"/>
+<path class="w" style="animation-duration:6s" d="M0 130C160 116 340 144 500 130S840 116 1000 130S1340 144 1500 130S1840 116 2000 130V150H0Z" fill="#00FF88" fill-opacity=".45"/></g>
+<text x="500" y="55" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#F0F6FC">Let's build something amazing together</text>
+<text x="500" y="84" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#00FF88">Always Learning • Always Building • Always Improving</text>
+</svg>
